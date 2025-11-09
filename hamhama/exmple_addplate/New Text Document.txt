@@ -1,0 +1,3 @@
+esm: Honey Walnut
+soum: 9.5
+description:Soft, golden dinner rolls baked with a hint of sweet honey and topped with crunchy toasted walnuts. Perfect as a sweet-savory side or a cozy snack.

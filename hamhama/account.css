@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 30px;
+}
+
+.account-container {
+    max-width: 500px;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+input[type="submit"] {
+    background: #e4b95b;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: #cfa848;
+}
+
+.msg {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.msg.success {
+    background-color: rgba(76, 175, 80, 0.2);
+    color: green;
+}
+
+.msg.error {
+    background-color: rgba(244, 67, 54, 0.2);
+    color: red;
+}
+.back-home {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #e4b95b;
+    font-weight: bold;
+    transition: color 0.3s;
+    text-align: center;
+}
+
+.back-home:hover {
+    color: #cfa848;
+}
+.delete-btn {
+    margin-top: 25px;
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
